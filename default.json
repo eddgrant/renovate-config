@@ -4,7 +4,8 @@
     "config:recommended",
     ":dependencyDashboard",
     ":separateMultipleMajorReleases",
-    ":enableVulnerabilityAlertsWithLabel(security)"
+    ":enableVulnerabilityAlertsWithLabel(security)",
+    "helpers:pinGitHubActionDigests"
   ],
   "timezone": "Europe/London",
   "minimumReleaseAge": "21 days",

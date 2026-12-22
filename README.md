@@ -27,6 +27,7 @@ Renovate resolves the preset by reading [`default.json`](./default.json) from th
 ### Security
 
 - **Vulnerability alerts bypass the age gate** — CVE-driven updates flow immediately, labelled `security`.
+- **GitHub Actions are pinned to commit SHAs** (`helpers:pinGitHubActionDigests`) — each `uses:` becomes `owner/action@<sha> # v1.2.3`. A tag can be moved to different code; a SHA can't. Renovate keeps the SHA and the version comment up to date, and the pinning PRs automerge like other `pin` updates.
 
 ### Grouping
 
